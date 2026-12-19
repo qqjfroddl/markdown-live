@@ -1,0 +1,11 @@
+// 클라우드플레어 Workers 설정 (2026-12-19 버셀에서 이전 — 팀 스킬 vercel-to-cloudflare, 기준 사례 deeptact-erp)
+// 비밀값은 여기 쓰지 않는다: npx wrangler secret put <이름>
+{
+  "$schema": "node_modules/wrangler/config-schema.json",
+  "name": "markdown-live",
+  "main": ".open-next/worker.js",
+  "compatibility_date": "2026-12-01",
+  "compatibility_flags": ["nodejs_compat", "global_fetch_strictly_public"],
+  "assets": { "directory": ".open-next/assets", "binding": "ASSETS" },
+  "observability": { "enabled": true }
+}
